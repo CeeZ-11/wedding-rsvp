@@ -16,7 +16,7 @@ import {
   RefreshCw,
   Wand2,
   Microwave,
-  Vacuum,
+  Brush,
   Fan,
   CookingPot,
 } from 'lucide-react';
@@ -45,7 +45,7 @@ export const GIFTS: GiftItem[] = [
   { id: 'food-processor', name: 'Food Processor', icon: RefreshCw },
   { id: 'hand-mixer', name: 'Hand Mixer', icon: Wand2 },
   { id: 'microwave-oven', name: 'Microwave Oven', icon: Microwave },
-  { id: 'vacuum-cleaner', name: 'Vacuum Cleaner', icon: Vacuum },
+  { id: 'vacuum-cleaner', name: 'Vacuum Cleaner', icon: Brush },
   { id: 'rechargeable-electric-fan', name: 'Rechargeable Electric Fan', icon: Fan },
   { id: 'pressure-cooker', name: 'Pressure Cooker', icon: CookingPot },
 ];
