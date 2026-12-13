@@ -80,7 +80,7 @@ export const entourage: EntourageData = {
       { name: "Ferlita Quinimon", role: "Bridesmaid", relation: "Friend of the Groom" },
       { name: "Ekklesia Mission", role: "Bridesmaid", relation: "Friend of the Bride" },
       { name: "Ivy Grace Karaan", role: "Bridesmaid", relation: "Friend of the Bride" },
-      { name: "Leizyl Resabal", role: "Bridesmaid", relation: "Friend of the Bride" },
+      { name: "Mary Cris Arcamo", role: "Bridesmaid", relation: "Friend of the Bride" },
       { name: "Nerilynne Briones", role: "Bridesmaid", relation: "Friend of the Bride" },
       { name: "Angeli Vistal", role: "Bridesmaid", relation: "Friend of the Bride" },
     ],
